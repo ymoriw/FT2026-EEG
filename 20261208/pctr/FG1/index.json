@@ -1,0 +1,128 @@
+{
+  "gds_sha256": "0f9eb2aa3348e70a1d754afca45be95ff6d285a4f04cedc169b530bf81989680",
+  "max_depth": 7,
+  "reachable_cells": 3017,
+  "views": [
+    {
+      "file": "01-chip_top-level-01.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 1,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "02-chip_top-level-02.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 2,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "03-chip_top-level-03.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 3,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "04-chip_top-level-04.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 4,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "05-chip_top-level-05.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 5,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "06-chip_top-level-06.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 6,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "07-chip_top-level-07.png",
+      "cell": "chip_top",
+      "root_min_depth": 0,
+      "display_depth": 7,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "cell-padring.png",
+      "cell": "padring",
+      "root_min_depth": 1,
+      "display_depth": 6,
+      "width_um": 3932.0,
+      "height_um": 2531.0
+    },
+    {
+      "file": "cell-afe_top.png",
+      "cell": "afe_top",
+      "root_min_depth": 1,
+      "display_depth": 4,
+      "width_um": 1100.0,
+      "height_um": 1447.0
+    },
+    {
+      "file": "cell-adc_top.png",
+      "cell": "adc_top",
+      "root_min_depth": 1,
+      "display_depth": 4,
+      "width_um": 1210.0,
+      "height_um": 1447.0
+    },
+    {
+      "file": "cell-eeg_digital_top.png",
+      "cell": "eeg_digital_top",
+      "root_min_depth": 1,
+      "display_depth": 1,
+      "width_um": 440.0,
+      "height_um": 900.0
+    },
+    {
+      "file": "cell-eeg_bias.png",
+      "cell": "eeg_bias",
+      "root_min_depth": 1,
+      "display_depth": 2,
+      "width_um": 109.2,
+      "height_um": 1092.26
+    },
+    {
+      "file": "cell-eeg_ref.png",
+      "cell": "eeg_ref",
+      "root_min_depth": 1,
+      "display_depth": 1,
+      "width_um": 913.0,
+      "height_um": 59.0
+    },
+    {
+      "file": "cell-eeg_testmux.png",
+      "cell": "eeg_testmux",
+      "root_min_depth": 1,
+      "display_depth": 1,
+      "width_um": 125.5,
+      "height_um": 39.96
+    },
+    {
+      "file": "cell-T62_Bondpad_5LM_CUP3.png",
+      "cell": "T62_Bondpad_5LM_CUP3",
+      "root_min_depth": 4,
+      "display_depth": 0,
+      "width_um": 68.0,
+      "height_um": 65.325
+    }
+  ],
+  "runtime_min": 0.34
+}
